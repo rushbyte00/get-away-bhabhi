@@ -1,10 +1,26 @@
-# Get Away · Bhabhi
+<p align="center">
+  <img src="docs/brand/banner.png" alt="Get Away · Bhabhi" width="100%" />
+</p>
 
-> The classic Indian shedding card game — dump every card, follow suit if you can, and don't be the last one holding them.
+<h1 align="center">Get Away · Bhabhi</h1>
+
+<p align="center">
+  <em>The classic Indian shedding card game — dump every card, follow suit if you can, and don't be the last one holding them.</em>
+</p>
+
+<p align="center">
+  <a href="https://github.com/notknowngamerz/get-away-bhabhi/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/notknowngamerz/get-away-bhabhi?style=flat-square&color=d4af37" /></a>
+  <a href="https://github.com/notknowngamerz/get-away-bhabhi/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/notknowngamerz/get-away-bhabhi/ci.yml?style=flat-square&label=ci" /></a>
+  <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/notknowngamerz/get-away-bhabhi?style=flat-square&color=d4af37" /></a>
+  <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%2010%2F11-0b1d16?style=flat-square" />
+  <img alt="Electron" src="https://img.shields.io/badge/electron-44-0b1d16?style=flat-square" />
+</p>
+
+---
 
 **Get Away (Bhabhi)** is a complete desktop card game for Windows, built with Electron, React and TypeScript. Three to eight players, a ruthless-but-fair AI table, animated dealing, synthesized sound design and a polished installer.
 
-![Get Away · Bhabhi — main menu](docs/screenshots/menu.jpg)
+![Get Away · Bhabhi — table](docs/screenshots/your-turn.jpg)
 
 ---
 
