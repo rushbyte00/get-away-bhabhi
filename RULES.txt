@@ -1,0 +1,25 @@
+GET AWAY · BHABHI — WORKING RULES
+
+1. GOAL: Dump all cards. Last player holding cards = Bhabhi (loser).
+
+2. SETUP: 52-card deck. 3–6 players. Deal evenly. Ace of Spades holder leads first.
+
+3. LEAD: Leader plays ANY card. That suit = LED SUIT.
+
+4. FOLLOW: Every player must play the led suit if they have it.
+
+5. THOKU (VOID): If a player has NO card of the led suit, they may throw ANY card. This is called THOKU. From the second turn onward, a Thoku stops the trick immediately: only led-suit cards compete and the highest led-suit card wins the pile.
+
+6. FIRST TURN IS THOKU MAAF: The opening turn is always Maaf. Every active player plays a card and all cards in that trick are DISCARDED, even if one or more Thokus are played. It is NOT an immediate stop and no one takes the pile. Normal Thoku rules apply from the second turn onward.
+
+7. COMPLETE SUIT (NO THOKU): If every player follows the led suit and nobody plays Thoku, all played cards are DISCARDED. There is no winner. The player who played the highest led-suit card leads the next round (or the next active player if they are already safe).
+
+8. THOKU PRESENT (SECOND TURN ONWARD): If a Thoku occurs, only cards of the led suit compete. The highest led-suit card wins. The winner takes ALL cards played in that round, including the Thoku card(s), back into their hand. The winner leads the next round.
+
+9. SAFE: A player with 0 cards is SAFE and is no longer active.
+
+10. NO TRUMP: There is no trump suit. There is no scoring system.
+
+11. WINNING = BAD: Taking cards increases your hand. The objective is to dump cards, so players generally want to avoid being the player who takes the cards.
+
+12. ENDGAME HIGH-CARD RULE: If only 2 players remain and one player empties their hand in the final trick, but their last played card was higher than the other player's last card, then that emptied player is the Bhabhi. This prevents winning safely by playing a high card to empty your hand.

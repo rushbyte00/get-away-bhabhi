@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-electron/
+release/
+out/
+*.asar
+win-unpacked/
+
+# Keep the app icon source (build/icon.ico); ignore anything else generated there
+build/*
+!build/icon.ico
+
+# Installer output
+installer/output/
+*.exe
+*.msi
+*.blockmap
+
+# Temp files
+temp/
+*.tmp
+*.log
+npm-debug.log*
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*.suo
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Tooling caches
+*.bak

@@ -1,0 +1,100 @@
+{
+  "name": "get-away-bhabhi",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Get Away (Bhabhi) — the classic Indian shedding card game. Dump your cards. Last one holding them is the Bhabhi.",
+  "author": "notknowngamerz",
+  "license": "MIT",
+  "homepage": "https://github.com/notknowngamerz/get-away-bhabhi#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/notknowngamerz/get-away-bhabhi.git"
+  },
+  "bugs": {
+    "url": "https://github.com/notknowngamerz/get-away-bhabhi/issues"
+  },
+  "keywords": [
+    "bhabhi",
+    "get-away",
+    "card-game",
+    "electron",
+    "react",
+    "typescript",
+    "vite",
+    "tailwindcss"
+  ],
+  "main": "src-electron/main.cjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "npm run typecheck && npm run format:check",
+    "electron": "electron .",
+    "electron:dev": "concurrently \"npm run dev\" \"wait-on http://localhost:5173 && cross-env NODE_ENV=development electron .\"",
+    "electron:build": "npm run build && electron-builder --win --x64 --dir",
+    "installer": "node scripts/make-installer-assets.cjs && npm run electron:build"
+  },
+  "dependencies": {
+    "clsx": "2.1.1",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "tailwind-merge": "3.4.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.1.17",
+    "@types/node": "22.19.17",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "5.1.1",
+    "concurrently": "^10.0.5",
+    "cross-env": "^7.0.3",
+    "electron": "^44.4.5",
+    "electron-builder": "^26.15.3",
+    "png-to-ico": "^3.0.2",
+    "prettier": "^3.10.3",
+    "sharp": "^0.35.5",
+    "tailwindcss": "4.1.17",
+    "typescript": "5.9.3",
+    "vite": "^7.3.8",
+    "vite-plugin-singlefile": "2.3.0",
+    "wait-on": "^9.1.0"
+  },
+  "build": {
+    "appId": "com.notknowngamerz.getaway.bhabhi",
+    "productName": "Get Away - Bhabhi",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "src-electron/**/*"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Get Away - Bhabhi",
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "installerHeaderIcon": "build/icon.ico"
+    }
+  }
+}

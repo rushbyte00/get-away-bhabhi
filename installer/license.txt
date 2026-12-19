@@ -1,0 +1,13 @@
+Get Away (Bhabhi) - License
+
+Copyright (c) 2026 notknowngamerz. All rights reserved.
+
+This software is provided for personal entertainment use. You may install and
+play it freely. Redistribution, resale, or repackaging of this installer or the
+bundled application without written permission is not allowed.
+
+The game runs on Electron and open-source JavaScript libraries, which are
+distributed under their own licenses (see LICENSES.chromium.html in the
+application folder). No warranty is provided; play at your own risk.
+
+Card game rules are traditional and not owned by anyone.
